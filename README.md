@@ -13,7 +13,7 @@ For the mathematical background, definitions, and derivations, please refer to t
    Template script for implementing the Plebanski formulation with energy–momentum contribution for general problems, given a metric ansatz and an energy–momentum tensor $T_{\mu \nu}$. It computes the required Plebanski variables and can be adapted to a wide range of gravity problems.
 
 - `Perf_Fluid_Pleb.ipynb`  
-  Example of applying the KN product construction to compute the Plebanski matter source $T^i$ from a perfect fluid energy–momentum tensor $T_{\mu \nu}$.
+  Example of applying the KN product construction to compute the Plebanski matter source $T^i$ from a perfect fluid energy–momentum tensor $T_{\mu \nu}$. This is an implementation of a specific example considered in Krasnov (https://arxiv.org/abs/0904.0423).
 
 - `RN_Pleb.ipynb`  
   Application of the Plebanski formulation, using the KN product construction, to a spherically symmetric charged ansatz leading to the Reissner–Nordström spacetime. This notebook shows how the Plebanski variables are obtained; refer to the paper for the details on how to extract the solution to the field equations from the variables.
