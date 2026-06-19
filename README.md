@@ -6,7 +6,7 @@ This repository accompanies our paper on the incorporation of energy–momentum 
 
 The notebooks provide symbolic computations related to the construction and application of the Plebanski energy–momentum contribution by implementing algorithms to compute relavent self-dual variables. In particular, they show how the Plebanski matter source $T^i$ can be constructed from the Kulkarni–Nomizu (KN) product of the traceless energy–momentum tensor with the metric, as shown in the paper. 
 
-For the mathematical background, definitions, and derivations, please refer to the accompanying paper (to be added soon).
+For the mathematical background, definitions, and derivations, please refer to the accompanying paper (https://arxiv.org/abs/2606.20042).
 
 ## Contents
 - `Gen_EM_Pleb.ipynb`  
